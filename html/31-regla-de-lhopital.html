@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mxa860ax-jyjxzblmq">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>3.1. Regla de L´Hôpital | Análisis II</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/form/form.js"></script><link rel="stylesheet" href="../idevices/form/form.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mxa860ax-jyjxzblmq" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Derivadas: Optimización. Regla de L&#039;Hopital</a>
+</li>
+<li> <a href="../html/1-introduccion.html" class="daddy">1. Introducción</a>
+<ul class="other-section">
+<li> <a href="../html/11-extremos-absolutos.html" class="no-ch">1.1. Extremos absolutos</a>
+</li>
+<li> <a href="../html/12-estudio-de-los-extremos-de-una-funcion-definida.html" class="no-ch">1.2. Estudio de los extremos de una función definida a trozos</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-problemas-de-optimizacion.html" class="daddy">2. Problemas de optimización</a>
+<ul class="other-section">
+<li> <a href="../html/21-planteamiento-del-problema.html" class="no-ch">2.1. Planteamiento del problema</a>
+</li>
+<li> <a href="../html/22-solucion-del-problema.html" class="no-ch">2.2. Solución del problema</a>
+</li>
+<li> <a href="../html/23-problemas.html" class="no-ch">2.3. Problemas</a>
+</li>
+</ul>
+</li>
+<li class="current-page-parent"> <a href="../html/3-aplicaciones-de-las-derivadas-al-calculo-de-limi.html" class="daddy">3.  Aplicaciones de las derivadas al cálculo de límites</a>
+<ul class="other-section">
+<li class="active"> <a href="../html/31-regla-de-lhopital.html" class="active no-ch">3.1. Regla de L´Hôpital</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/4-especial-selectividad.html" class="no-ch">4.  Especial Selectividad</a>
+</li>
+</ul>
+</nav><main id="page-mxa860ax-jyjxzblmq" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis II</p>
+<p class="package-subtitle">Derivadas: Optimización. Regla de L&#039;Hopital</p></div>
+<div class="page-header"><h1 class="page-title">3.1. Regla de L´Hôpital</h1></div>
+</header><div id="page-content-page-mxa860ax-jyjxzblmq" class="page-content">
+<article id="block-mxa860az-idbh0cjzc" class="box no-header sin-titulo">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mxa860az-z26yzkqiq" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mxa860az-z26yzkqiq&quot;}">
+<div class="exe-text-template">
+    <table border="0" style="width: 100%;" cellpadding="10">
+<tbody>
+<tr>
+<td style="width: 65.1258%;">
+<p style="text-align: justify;">En multitud de ocasiones podemos realizar un mismo proceso de diversas formas y obtener el mismo resultado. Por ejemplo, para cocinar una receta de "Garbanzos con Bacalao", podemos cocinar los garbanzos de varias formas, con una olla express, cocinar los garbanzos en una cacerola a fuego lento, con uno de esos nuevos robots de cocinas, pero el resultado sigue siendo el mismo, un magnífico plato de garbanzos con bacalao.</p>
+<p style="text-align: justify;">Esto no ocurre solo en la cocina. Si me hace falta comprar un ordenador, puedo hacerlo en unos grandes almacenes, puedo adquirirlo por internet o llamando por teléfono a una tienda para que lo envíen por correo. El resultado es el mismo, disponer de un ordenador en casa para realizar este curso.</p>
+<p style="text-align: justify;">A<span style="font-family: inherit; font-size: inherit;"> la hora de calcular los límites, ocurre lo mismo, vamos a disponer de diversas herramientas para resolverlos. Algunos métodos nos gustarán más que otros, pero al igual que te ocurre como cuando cocinas los garbanzos con bacalao, si lo haces con la olla express, se cocinan más rápido, pero a fuego lento, salen más sabrosos.</span></p>
+</td>
+<td style="width: 350.358%;">
+<p><img src="../content/resources/Chef.jpg" width="386" height="380" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>   Aquí vas a descubrir una nueva forma de calcular límites indeterminados, con la ayuda de la regla de L'Hôpital.</p>
+</div>
+</div>
+</div>
+</article><article id="block-mxa860az-p9rqfv1ha" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Regla de L´Hôpital</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mxa860az-svtc0rqf5" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mxa860az-svtc0rqf5&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="15" style="width: 100%; background-color: #BFEDD2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Si \(f\) y \(g\) son dos funciones derivables en el punto \(a\) verificando que \(\lim\limits_{x\to a} f(x) = 0\), \(\lim\limits_{x\to a} g(x) = 0\) y además existe \(\lim\limits_{x\to a} \dfrac{f'(x)}{g'(x)}\), podemos afirmar que<br />\[<br />\lim\limits_{x\to a} \dfrac{f'(x)}{g'(x)} = \lim\limits_{x\to a} \dfrac{f(x)}{g(x)}<br />\]</p>
+<div align="left">Es decir, si \(\lim\limits_{x\to a} \dfrac{f(x)}{g(x)}=\dfrac{0}{0}\)  y \(\lim\limits_{x\to a} \dfrac{f'(x)}{g'(x)} =l\), entonces \[\lim\limits_{x\to a} \dfrac{f(x)}{g(x)}=l\]</div>
+</td>
+</tr>
+</tbody>
+</table>
+<div style="text-align: center;" align="left"><br /></div>
+</div>
+</div>
+</div>
+</article><article id="block-mxa860az-7c2h1tahr" class="box no-header sin-titulo">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mxa860az-vgpvrjcq8" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mxa860az-vgpvrjcq8&quot;}">
+<div class="exe-text-template">
+    <p style="text-align: justify;">Ahora disponemos de una nueva herramienta para calcular límites. Esta regla la puedes utilizar siempre que cumplas las condiciones que indica el teorema, teniendo en cuenta que \(a\) puede ser cualquier número real, \(+\infty\) ó \(-\infty\). Por otra parte, indicarte que también puedes utilizar la regla de L'Hopital para las indeterminaciones del tipo \(\dfrac{\pm\infty}{\pm\infty}\), como detallamos a continuación:</p>
+</div>
+</div>
+</div>
+</article><article id="block-mxa860az-wh0frl7dq" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Regla de L´Hôpital V\(\boldsymbol{\infty}\)</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mxa860az-yrfup16us" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mxa860az-yrfup16us&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="15" style="width: 100%; background-color: #BFEDD2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p><br /></p>
+<p>Si \(f\) y \(g\) son dos funciones derivables en el punto \(a\) verificando que \(\lim\limits_{x\to a} f(x) = \pm\infty\) y \(\lim\limits_{x\to a} g(x) = \pm\infty\) y además existe \(\lim\limits_{x\to a} \dfrac{f'(x)}{g'(x)}\) podemos afirmar que<br />\[<br />\lim\limits_{x\to a} \dfrac{f'(x)}{g'(x)} = \lim\limits_{x\to a} \dfrac{f(x)}{g(x)}<br />\]<br />Es decir, si \(\lim\limits_{x\to a} \dfrac{f(x)}{g(x)} = \left(\dfrac{\pm\infty}{\pm\infty}\right)\) y \(\lim\limits_{x\to a} \dfrac{f'(x)}{g'(x)} = l\), entonces<br />\[<br />\lim\limits_{x\to a} \dfrac{f(x)}{g(x)} = l<br />\]</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+</div>
+</div>
+</div>
+</article><article id="block-mxagi7rz-a7afh9xb8" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796477812701-etu0gdhk3" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796477812701-etu0gdhk3&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Determina el siguiente límite:</p>
+<p style="text-align: center; margin: 12px 0 4px 0;">\[\lim_{x \to 0} \frac{\operatorname{sen}(x)}{x}\]</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Evaluación directa e identificación de la indeterminación</h4>
+<p>Sustituimos directamente \(x = 0\) en el numerador y en el denominador para comprobar el comportamiento inicial de la función:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin: 6px 0;">\[ \lim_{x \to 0} \frac{\operatorname{sen}(x)}{x} = \frac{\operatorname{sen}(0)}{0} = \left[\frac{0}{0}\right] \implies \boldsymbol{\text{Indeterminación}} \]</p>
+<p style="margin-bottom: 0;">Al obtener una indeterminación del tipo \(\left[\dfrac{0}{0}\right]\), podemos recurrir a la <strong>regla de L'Hôpital</strong> para resolverla.</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Aplicación de la regla de L'Hôpital</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Verificación de las condiciones:</strong> Las funciones del numerador, \(f(x) = \operatorname{sen}(x)\), y del denominador, \(g(x) = x\), son continuas y derivables en todo \(\mathbb{R}\) (y, en particular, en un entorno reducido de \(x = 0\)), cumpliéndose además que \(g'(x) = 1 \neq 0\).</p>
+<p><strong>2. Derivamos numerador y denominador por separado:</strong></p>
+<ul>
+<li>Derivada del numerador: \(\big(\operatorname{sen}(x)\big)' = \cos(x)\)</li>
+<li>Derivada del denominador: \((x)' = 1\)</li>
+</ul>
+<p><strong>3. Calculamos el límite del cociente de derivadas:</strong></p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to 0} \frac{\operatorname{sen}(x)}{x} = \left[\frac{0}{0}\right] \stackrel{\text{L'H}}{=} \lim_{x \to 0} \frac{\cos(x)}{1} = \frac{\cos(0)}{1} = \frac{1}{1} = \boldsymbol{1} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Interpretación gráfica</h4>
+<p>Aunque la función \(f(x) = \dfrac{\operatorname{sen}(x)}{x}\) no está definida en \(x = 0\) (donde presenta una discontinuidad evitable indicada con un punto hueco), al aproximarnos a \(0\) tanto por la izquierda como por la derecha su gráfica tiende suavemente hacia \(y = 1\):</p>
+<!-- Gráfica SVG en paleta de azules de f(x) = sen(x) / x -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 265" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBlueSinLH" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 230, 195; sx=85 por cada π, sy=135) --> <g stroke="#e3f2fd" stroke-width="1"> <line x1="60" y1="22" x2="60" y2="245"></line> <line x1="145" y1="22" x2="145" y2="245"></line> <line x1="315" y1="22" x2="315" y2="245"></line> <line x1="400" y1="22" x2="400" y2="245"></line> <line x1="32" y1="60" x2="428" y2="60"></line> <line x1="32" y1="127.5" x2="428" y2="127.5"></line> </g> <!-- Línea de nivel del límite y = 1 --> <line x1="32" y1="60" x2="428" y2="60" stroke="#90caf9" stroke-width="1.3" stroke-dasharray="4,3"></line> <!-- Ejes coordenados --> <line x1="28" y1="195" x2="432" y2="195" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueSinLH)"></line> <text x="437" y="199" font-size="12.5" font-weight="bold" fill="#37474f">X</text> <line x1="230" y1="252" x2="230" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueSinLH)"></line> <text x="237" y="21" font-size="12.5" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10.5" fill="#607d8b" text-anchor="middle"> <line x1="60" y1="192" x2="60" y2="198" stroke="#455a64"></line><text x="60" y="185">−2π</text> <line x1="145" y1="192" x2="145" y2="198" stroke="#455a64"></line><text x="145" y="185">−π</text> <line x1="315" y1="192" x2="315" y2="198" stroke="#455a64"></line><text x="315" y="185">π</text> <line x1="400" y1="192" x2="400" y2="198" stroke="#455a64"></line><text x="400" y="185">2π</text> </g> <g font-size="10.5" fill="#607d8b" text-anchor="end"> <line x1="227" y1="127.5" x2="233" y2="127.5" stroke="#455a64"></line><text x="223" y="131">0,5</text> <line x1="227" y1="60" x2="233" y2="60" stroke="#d84315"></line><text x="221" y="55" font-weight="bold" fill="#d84315">1</text> </g> <!-- Curva f(x) = sen(x) / x con Bézier cúbicas suaves --> <path d="M 43.3,183.7 C 48.9,185.5 54.4,190.6 60.0,195.0 C 76.1,207.8 92.3,224.3 108.4,224.3 C 120.6,224.3 132.8,214.4 145.0,195.0 C 173.3,150.0 201.7,60.0 230.0,60.0 C 258.3,60.0 286.7,150.0 315.0,195.0 C 327.2,214.4 339.4,224.3 351.6,224.3 C 367.7,224.3 383.9,207.8 400.0,195.0 C 405.6,190.6 411.1,185.5 416.7,183.7" fill="none" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"></path> <text x="336" y="102" font-size="12" font-weight="bold" fill="#1565c0">f(x) = sen(x) / x</text> <!-- Punto hueco en (0, 1) indicando el valor del límite --> <circle cx="230" cy="60" r="5" fill="#ffffff" stroke="#d84315" stroke-width="2.5"></circle> <text x="242" y="48" font-size="11" font-weight="bold" fill="#d84315">Lím = 1 (punto hueco en (0, 1))</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Solución final:</strong><br />\[ \boldsymbol{\lim_{x \to 0} \frac{\operatorname{sen}(x)}{x} = 1} \]</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mxa860az-drgz7q5tc" class="box caja-morada boton-morado">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_formulario.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Selecciona</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mxa860az-iiruoey72" class="idevice_node form" data-idevice-path="../idevices/form/" data-idevice-type="form" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mxa860az-iiruoey72&quot;,&quot;evaluation&quot;:false,&quot;evaluationID&quot;:&quot;&quot;,&quot;passScoreMode&quot;:&quot;global&quot;,&quot;passScoreCustom&quot;:5,&quot;repeatActivity&quot;:true,&quot;isScorm&quot;:0,&quot;textButtonScorm&quot;:&quot;Guardar la puntuación&quot;,&quot;weighted&quot;:100,&quot;msgs&quot;:{&quot;msgScoreScorm&quot;:&quot;La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.&quot;,&quot;msgYouScore&quot;:&quot;Tu puntuación es&quot;,&quot;msgEndGameScore&quot;:&quot;Comience la partida antes de guardar la puntuación.&quot;,&quot;msgScore&quot;:&quot;Puntuación&quot;,&quot;msgWeight&quot;:&quot;Peso&quot;,&quot;msgYouLastScore&quot;:&quot;La última puntuación guardada es&quot;,&quot;msgOnlySaveScore&quot;:&quot;¡Solo puede guardar la puntuación una vez!&quot;,&quot;msgOnlySave&quot;:&quot;Solo puede guardar una vez&quot;,&quot;msgOnlySaveAuto&quot;:&quot;Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.&quot;,&quot;msgSaveAuto&quot;:&quot;Su puntuación se guardará automáticamente después de cada pregunta.&quot;,&quot;msgSeveralScore&quot;:&quot;Puede guardar la puntuación tantas veces como quiera&quot;,&quot;msgPlaySeveralTimes&quot;:&quot;Puede realizar esta actividad cuantas veces quiera&quot;,&quot;msgActityComply&quot;:&quot;Ya ha realizado esta actividad.&quot;,&quot;msgUncompletedActivity&quot;:&quot;Actividad no completada&quot;,&quot;msgSuccessfulActivity&quot;:&quot;Actividad superada. Puntuación: %s&quot;,&quot;msgUnsuccessfulActivity&quot;:&quot;Actividad no superada. Puntuación: %s&quot;,&quot;msgPassScore&quot;:&quot;Puntuación mínima necesaria para aprobar esta actividad: %s&quot;,&quot;msgTypeGame&quot;:&quot;Formulario&quot;,&quot;msgStartGame&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTime&quot;:&quot;Tiempo por pregunta&quot;,&quot;msgSaveScore&quot;:&quot;Guardar la puntuación&quot;,&quot;msgResult&quot;:&quot;Resultado&quot;,&quot;msgCheck&quot;:&quot;Comprobar&quot;,&quot;msgReset&quot;:&quot;Reiniciar&quot;,&quot;msgShowAnswers&quot;:&quot;Mostrar respuestas&quot;,&quot;msgTestResultPass&quot;:&quot;¡Felicidades! Has pasado la prueba&quot;,&quot;msgTestResultNotPass&quot;:&quot;Lo siento. Has fallado la prueba&quot;,&quot;msgTrueFalseHelp&quot;:&quot;Di si la afirmación es verdadera o falsa&quot;,&quot;msgDropdownHelp&quot;:&quot;Elige la respuesta correcta entre las opciones propuestas&quot;,&quot;msgFillHelp&quot;:&quot;Rellena los espacios en blanco con la palabra apropiada&quot;,&quot;msgSingleSelectionHelp&quot;:&quot;Opción múltiple con solo una respuesta correcta&quot;,&quot;msgMultipleSelectionHelp&quot;:&quot;Opción múltiple con varias respuestas correctas&quot;,&quot;msgPlayStart&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTrue&quot;:&quot;Verdadero&quot;,&quot;msgFalse&quot;:&quot;Falso&quot;,&quot;msgNext&quot;:&quot;Siguiente&quot;,&quot;msgPrevious&quot;:&quot;Anterior&quot;,&quot;msgSuggestion&quot;:&quot;Sugerencia&quot;,&quot;msgOk&quot;:&quot;Correcto&quot;,&quot;msgKO&quot;:&quot;Incorrecto&quot;,&quot;msgHide&quot;:&quot;Ocultar&quot;},&quot;id&quot;:&quot;idevice-mxa860az-iiruoey72&quot;,&quot;questionsRandom&quot;:false,&quot;percentageQuestions&quot;:&quot;100&quot;,&quot;time&quot;:&quot;0&quot;,&quot;eXeFormInstructions&quot;:&quot;&quot;,&quot;questionsData&quot;:[{&quot;id&quot;:&quot;1796478497668-MAWRH&quot;,&quot;activityType&quot;:&quot;selection&quot;,&quot;baseText&quot;:&quot;&lt;p&gt;Determina \\( \\lim\\limits_{x \\to +\\infty}\\dfrac{e^x}{x}\\)&lt;/p&gt;&quot;,&quot;feedbackRight&quot;:&quot;&quot;,&quot;feedbackWrong&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;&quot;,&quot;wrongAnswersValue&quot;:&quot;&quot;,&quot;selectionType&quot;:&quot;single&quot;,&quot;answers&quot;:[{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(0\\)&quot;},{&quot;0&quot;:true,&quot;1&quot;:&quot;\\(+\\infty\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(-\\infty\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(1\\)&quot;}],&quot;answer&quot;:&quot;1&quot;,&quot;capitalization&quot;:false,&quot;strict&quot;:false,&quot;order&quot;:0,&quot;customScore&quot;:1,&quot;time&quot;:0}],&quot;addBtnAnswers&quot;:true,&quot;eXeIdeviceTextAfter&quot;:&quot;&quot;,&quot;showSlider&quot;:false}" data-idevice-template="form.html">
+<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-mxa860az-iiruoey72" data-evaluationb="false" data-evaluationid=""></div>
+            <div id="frmMainContainer-idevice-mxa860az-iiruoey72" class="form-IDevice" data-id="idevice-mxa860az-iiruoey72">
+                <div class="form-Data js-hidden">{}</div>
+                
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-mxa860az-iiruoey72">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-mxa860az-iiruoey72" style="display:none;">
+                      <button  id="frmStartGame-idevice-mxa860az-iiruoey72" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-mxa860az-iiruoey72" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-mxa860az-iiruoey72" > </div>
+                        <div id="frmCover-idevice-mxa860az-iiruoey72" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-mxa860az-iiruoey72" class="form-results-container inline">
+                        <div id="form-score-idevice-mxa860az-iiruoey72" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-mxa860az-iiruoey72" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-mxa860az-iiruoey72" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-mxa860az-iiruoey72" />
+                        <input id="form-button-reset-idevice-mxa860az-iiruoey72" type="button" value="Reiniciar"
+                            data-id="idevice-mxa860az-iiruoey72" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-mxa860az-iiruoey72" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-mxa860az-iiruoey72" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>
+</div>
+</div>
+</article><article id="block-mxagpfhl-sgivjj9ni" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796478149287-fic6ty6q6" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796478149287-fic6ty6q6&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px;">
+<div style="flex: 1 1 320px;">
+<p style="margin-top: 0px; text-align: justify;">En un lago situado en la sierra vive una población de carpas que, en ausencia de depredadores, seguiría una función de crecimiento \(g(x) = x^2 - 3x - 6\), donde \(x\) indica el número de años que transcurre desde que se inserta la carpa en el ecosistema y \(g(x)\) simboliza el número de carpas que hay en el estanque transcurridos \(x\) años.</p>
+<p style="margin-bottom: 0px; text-align: justify;">Por otro lado, las carpas se alimentan, entre otras cosas, de un tipo especial de plantas que sigue una función de crecimiento \(f(x) = 4x^2 - 2x\), donde \(x\) indica también el número de años transcurridos y \(f(x)\) el peso (en kilos) que alcanza la colonia de plantas después de \(x\) años. Si la cantidad de plantas que come cada carpa viene expresada por la función \(h(x) = \dfrac{f(x)}{g(x)}\), indica la cantidad de plantas (en kilos) que puede ingerir cada carpa cuando el número de años se haga muy grande.</p>
+</div>
+<div style="flex: 0 1 240px; margin: 0 auto; text-align: center;"><img src="../content/resources/carpas.jpg" alt="Población de carpas y plantas acuáticas en el lago" style="max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #bbdefb; display: block; margin: 0 auto;" /></div>
+</div>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Planteamiento del límite e identificación de la indeterminación</h4>
+<p>Sustituimos las funciones \(f(x)\) y \(g(x)\) en la expresión de \(h(x)\), que indica los kilogramos de plantas disponibles por cada carpa transcurridos \(x\) años:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin: 6px 0;">\[ h(x) = \frac{f(x)}{g(x)} = \frac{4x^2 - 2x}{x^2 - 3x - 6} \]</p>
+<p style="margin-bottom: 0;">Que el número de años \(x\) se haga <em>muy grande</em> equivale a calcular el límite cuando \(x \to +\infty\). Al evaluar directamente el numerador y el denominador, obtenemos una indeterminación del tipo \(\left[\dfrac{+\infty}{+\infty}\right]\): \[ \lim_{x \to +\infty} \frac{4x^2 - 2x}{x^2 - 3x - 6} = \left[\frac{+\infty}{+\infty}\right] \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Resolución mediante la regla de L'Hôpital</h4>
+<p>Tanto el numerador \(f(x) = 4x^2 - 2x\) como el denominador \(g(x) = x^2 - 3x - 6\) son funciones polinómicas y, por tanto, continuas y derivables en todo \(\mathbb{R}\) (sin que se anule \(g'(x) = 2x - 3\) para valores suficientemente grandes de \(x\)). Aplicamos la <strong>regla de L'Hôpital</strong> de forma sucesiva:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Primera aplicación de la regla de L'Hôpital:</strong></p>
+<p>Derivamos numerador y denominador por separado:</p>
+<ul>
+<li>Derivada del numerador: \((4x^2 - 2x)' = 8x - 2\)</li>
+<li>Derivada del denominador: \((x^2 - 3x - 6)' = 2x - 3\)</li>
+</ul>
+<p style="text-align: center;">\[ \lim_{x \to +\infty} \frac{4x^2 - 2x}{x^2 - 3x - 6} = \left[\frac{+\infty}{+\infty}\right] \stackrel{\text{L'H}}{=} \lim_{x \to +\infty} \frac{8x - 2}{2x - 3} = \left[\frac{+\infty}{+\infty}\right] \]</p>
+<p><strong>2. Segunda aplicación de la regla de L'Hôpital:</strong></p>
+<p>Como persiste la indeterminación \(\left[\dfrac{+\infty}{+\infty}\right]\) y ambas nuevas funciones siguen siendo derivables, aplicamos L'Hôpital por segunda vez:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to +\infty} \frac{8x - 2}{2x - 3} = \left[\frac{+\infty}{+\infty}\right] \stackrel{\text{L'H}}{=} \lim_{x \to +\infty} \frac{8}{2} = \boldsymbol{4} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Evolución numérica e interpretación gráfica (asíntota horizontal)</h4>
+<p>Geométricamente, el resultado del límite indica que la recta <strong>\(y = 4\)</strong> es una <strong>asíntota horizontal</strong> de \(h(x)\) cuando \(x \to +\infty\). A medida que transcurren los años (a partir de \(x &gt; \dfrac{3 + \sqrt{33}}{2} \approx 4{,}37\), cuando el denominador \(g(x)\) es positivo), la cantidad de plantas que corresponde a cada carpa tiende progresivamente a \(4\text{ kg}\):</p>
+<table style="width: 100%; max-width: 540px; margin: 14px auto; border-collapse: collapse; text-align: center; font-size: 0.93em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 7px;">Años (\(x\))</th>
+<th style="border: 1px solid #bbdefb; padding: 7px;">\(6\)</th>
+<th style="border: 1px solid #bbdefb; padding: 7px;">\(10\)</th>
+<th style="border: 1px solid #bbdefb; padding: 7px;">\(20\)</th>
+<th style="border: 1px solid #bbdefb; padding: 7px;">\(50\)</th>
+<th style="border: 1px solid #bbdefb; padding: 7px;">\(100\)</th>
+<th style="border: 1px solid #bbdefb; padding: 7px; background-color: #f0f7ff;">\(x \to +\infty\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; background-color: #f7fbff;">\(h(x)\) (kg/carpa)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(11{,}00\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(5{,}94\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(4{,}67\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(4{,}22\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(4{,}11\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315; background-color: #f0f7ff;">\(\to 4\text{ kg}\)</td>
+</tr>
+</tbody>
+</table>
+<!-- Gráfica SVG en paleta de azules de h(x) y su asíntota horizontal y = 4 -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 275" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBlueCarpasLH" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Sombreado suave por encima de la asíntota y = 4 --> <rect x="107.5" y="25" width="312.5" height="160" fill="#e3f2fd" fill-opacity="0.35"></rect> <!-- Rejilla suave (origen en 55, 235; sx=12, sy=12.5) --> <g stroke="#e3f2fd" stroke-width="1"> <line x1="115" y1="25" x2="115" y2="235"></line> <line x1="175" y1="25" x2="175" y2="235"></line> <line x1="235" y1="25" x2="235" y2="235"></line> <line x1="295" y1="25" x2="295" y2="235"></line> <line x1="355" y1="25" x2="355" y2="235"></line> <line x1="415" y1="25" x2="415" y2="235"></line> <line x1="55" y1="135" x2="424" y2="135"></line> <line x1="55" y1="85" x2="424" y2="85"></line> <line x1="55" y1="35" x2="424" y2="35"></line> </g> <!-- Asíntota vertical x ≈ 4,37 (límite de positividad de g(x)) --> <line x1="107.5" y1="25" x2="107.5" y2="235" stroke="#90a4ae" stroke-width="1.3" stroke-dasharray="4,4"></line> <text x="103" y="38" font-size="9.5" font-weight="bold" fill="#607d8b" text-anchor="end">x ≈ 4,37</text> <!-- Asíntota horizontal y = 4 --> <line x1="55" y1="185" x2="424" y2="185" stroke="#d84315" stroke-width="1.8" stroke-dasharray="6,4"></line> <text x="415" y="201" font-size="11" font-weight="bold" fill="#d84315" text-anchor="end">Asíntota horizontal: y = 4 kg</text> <!-- Ejes coordenados --> <line x1="36" y1="235" x2="428" y2="235" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueCarpasLH)"></line> <text x="433" y="239" font-size="11.5" font-weight="bold" fill="#37474f">x (años)</text> <line x1="55" y1="262" x2="55" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueCarpasLH)"></line> <text x="62" y="21" font-size="11.5" font-weight="bold" fill="#37474f">h(x) (kg)</text> <!-- Marcas en los ejes --> <g font-size="10" fill="#607d8b" text-anchor="middle"> <text x="48" y="250">0</text> <line x1="115" y1="232" x2="115" y2="238" stroke="#455a64"></line><text x="115" y="250">5</text> <line x1="175" y1="232" x2="175" y2="238" stroke="#455a64"></line><text x="175" y="250">10</text> <line x1="235" y1="232" x2="235" y2="238" stroke="#455a64"></line><text x="235" y="250">15</text> <line x1="295" y1="232" x2="295" y2="238" stroke="#455a64"></line><text x="295" y="250">20</text> <line x1="355" y1="232" x2="355" y2="238" stroke="#455a64"></line><text x="355" y="250">25</text> <line x1="415" y1="232" x2="415" y2="238" stroke="#455a64"></line><text x="415" y="250">30</text> </g> <g font-size="10" fill="#607d8b" text-anchor="end"> <line x1="52" y1="185" x2="58" y2="185" stroke="#d84315"></line><text x="48" y="189" font-weight="bold" fill="#d84315">4</text> <line x1="52" y1="135" x2="58" y2="135" stroke="#455a64"></line><text x="48" y="139">8</text> <line x1="52" y1="85" x2="58" y2="85" stroke="#455a64"></line><text x="48" y="89">12</text> <line x1="52" y1="35" x2="58" y2="35" stroke="#455a64"></line><text x="48" y="39">16</text> </g> <!-- Curva h(x) = (4x^2 - 2x) / (x^2 - 3x - 6) para x > 5 (Bézier cúbicas exactas) --> <path d="M 118.6,29.5 C 122.0,68.0 129.0,112.0 139.0,131.6 C 155.0,154.0 188.0,168.0 235.0,172.5 C 285.0,176.5 350.0,179.0 415.0,180.0" fill="none" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"></path> <text x="275" y="156" font-size="11.5" font-weight="bold" fill="#1565c0" text-anchor="middle">h(x) = (4x² − 2x) / (x² − 3x − 6)</text> <!-- Puntos destacados sobre la curva --> <circle cx="127" cy="97.5" r="4" fill="#1565c0"></circle> <text x="135" y="95" font-size="10" font-weight="bold" fill="#0d47a1">(6, 11)</text> <circle cx="175" cy="160.8" r="4" fill="#1565c0"></circle> <text x="175" y="149" font-size="10" font-weight="bold" fill="#0d47a1" text-anchor="middle">(10; 5,94)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión final:</strong><br />Aplicando dos veces la regla de L'Hôpital, obtenemos \(\displaystyle \lim_{x \to +\infty} h(x) = 4\), por lo que cuando el número de años se haga muy grande cada carpa podrá ingerir <strong>\(\boldsymbol{4\text{ kilos}}\)</strong> de plantas.</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/3-aplicaciones-de-las-derivadas-al-calculo-de-limi.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/4-especial-selectividad.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

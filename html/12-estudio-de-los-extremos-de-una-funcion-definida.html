@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mxa860ax-vkppq3owo">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>1.2. Estudio de los extremos de una función definida a trozos | Análisis II</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mxa860ax-vkppq3owo" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Derivadas: Optimización. Regla de L&#039;Hopital</a>
+</li>
+<li class="current-page-parent"> <a href="../html/1-introduccion.html" class="daddy">1. Introducción</a>
+<ul class="other-section">
+<li> <a href="../html/11-extremos-absolutos.html" class="no-ch">1.1. Extremos absolutos</a>
+</li>
+<li class="active"> <a href="../html/12-estudio-de-los-extremos-de-una-funcion-definida.html" class="active no-ch">1.2. Estudio de los extremos de una función definida a trozos</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-problemas-de-optimizacion.html" class="daddy">2. Problemas de optimización</a>
+<ul class="other-section">
+<li> <a href="../html/21-planteamiento-del-problema.html" class="no-ch">2.1. Planteamiento del problema</a>
+</li>
+<li> <a href="../html/22-solucion-del-problema.html" class="no-ch">2.2. Solución del problema</a>
+</li>
+<li> <a href="../html/23-problemas.html" class="no-ch">2.3. Problemas</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/3-aplicaciones-de-las-derivadas-al-calculo-de-limi.html" class="daddy">3.  Aplicaciones de las derivadas al cálculo de límites</a>
+<ul class="other-section">
+<li> <a href="../html/31-regla-de-lhopital.html" class="no-ch">3.1. Regla de L´Hôpital</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/4-especial-selectividad.html" class="no-ch">4.  Especial Selectividad</a>
+</li>
+</ul>
+</nav><main id="page-mxa860ax-vkppq3owo" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis II</p>
+<p class="package-subtitle">Derivadas: Optimización. Regla de L&#039;Hopital</p></div>
+<div class="page-header"><h1 class="page-title">1.2. Estudio de los extremos de una función definida a trozos</h1></div>
+</header><div id="page-content-page-mxa860ax-vkppq3owo" class="page-content">
+<article id="block-mxa860ay-ltyzg8gzg" class="box no-header sin-titulo">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mxa860ay-ndhss6d2k" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mxa860ay-ndhss6d2k&quot;}">
+<div class="exe-text-template">
+    <p style="text-align: justify;">En ocasiones un suceso viene expresado por lo que en otros temas hemos llamado una función definida a trozos. Para este tipo de funciones, debemos analizar también los puntos donde cambia la definición de la función y por otra parte, verificar si los puntos donde la derivada se anula pertenecen al dominio de definición respectivo.</p>
+<p style="text-align: justify;">Así, nos podemos encontrar, por ejemplo, con el estudio de una función que nos indique la población de un determinado insecto en una determinada localidad (\(x\) medida en años y \(f(x)\) en miles de unidades) al lanzar ciertos productos químicos, y su aumento en el momento de reinsertar la especie en el ecosistema al desaparecer al cabo de un año.</p>
+<p style="text-align: justify;"> \[f(x)=<br />\begin{cases} <br />-x+1 &amp; \text{si } 0 \le x &lt; 1 \\<br />\dfrac{1}{2}x-\dfrac{1}{2} &amp; \text{si } 1 \le x \le 2<br />\end{cases}\]</p>
+<p style="text-align: justify;"> </p>
+<p style="text-align: justify;">La derivada de la función indicada es</p>
+<p style="text-align: justify;">\[f'(x)=<br />\begin{cases} <br />-1 &amp; \text{si } 0 &lt; x &lt; 1 \\<br />\dfrac{1}{2} &amp; \text{si } 1 &lt; x &lt; 2<br />\end{cases}\] </p>
+<p style="text-align: justify;">por lo que la derivada no se anula nunca. Sin embargo, al observar la gráfica de la función f, observamos que el máximo lo alcanzamos en uno de los puntos extremos del intervalo de definición y el mínimo en el punto donde cambia la definición de la función. El máximo lo alcanzamos para \(x=0, \ f(0) = 1\) y el mínimo para \(f(1) = 0\).<br style="clear: both;" /><br style="clear: both;" /></p>
+<p><img src="../content/resources/Gráfica de función lineal a trozos.jpg" align="center" height="30" width="50%" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><br /></p>
+</div>
+</div>
+</div>
+</article><article id="block-mxabhbge-ori4qmq9q" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796469372733-8bqrxehq4" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796469372733-8bqrxehq4&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px;">
+<div style="flex: 1 1 320px;">
+<p style="margin-top: 0;">Anabel ha comprado un móvil nuevo, última generación, y quiere probar todas las utilidades que trae éste. Ya ha probado la cámara de fotos, el reproductor de música y ahora quiere probar el GPS. El móvil tiene una aplicación que le indica la distancia a la que se encuentra de su casa en cada momento y, al final del paseo, le presenta una gráfica que le indica el tiempo transcurrido y la distancia a ésta (en cientos de metros). La función que indica esta distancia es:</p>
+<p style="text-align: center; margin: 12px 0;">\[f(x) = \begin{cases} 1 - (x - 1)^2 &amp; \text{si } 0 \le x &lt; 2 \\ x - 2 &amp; \text{si } 2 \le x \le 4 \end{cases}\]</p>
+<p style="margin-bottom: 0;">Calcula el punto más alejado de su casa al que ha llegado Anabel durante el paseo (indicando la distancia máxima en metros y el instante en que la alcanza).</p>
+</div>
+<div style="flex: 0 1 220px; margin: 0 auto; text-align: center;"><img src="../content/resources/movil2~2.jpg" alt="Teléfono móvil con aplicación GPS" style="max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #bbdefb; display: block; margin: 0 auto;" /></div>
+</div>
+</div>
+<p><br /></p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<p>Hallar el punto más alejado de su casa al que llega Anabel equivale a calcular el <strong>máximo absoluto</strong> de la función \(f(x)\) en el intervalo cerrado \([0, 4]\), teniendo en cuenta que los valores de \(f(x)\) están expresados en <strong>cientos de metros</strong> (\(1\text{ unidad} = 100\text{ m}\)).</p>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 16px; margin-bottom: 12px; font-size: 1.1em;">1. Continuidad en \([0, 4]\) (garantía de existencia del máximo absoluto)</h4>
+<p>En los tramos \([0, 2)\) y \((2, 4]\), la función es polinómica y, por tanto, continua. Comprobamos la continuidad en el punto de cambio de rama <strong>\(x = 2\)</strong>:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<ul style="margin-top: 0; margin-bottom: 8px;">
+<li>
+<p><strong>Valor de la función:</strong> \(f(2) = 2 - 2 = 0\)</p>
+</li>
+<li>
+<p><strong>Límite por la izquierda:</strong> \(\displaystyle \lim_{x \to 2^-} f(x) = \lim_{x \to 2^-} \big(1 - (x - 1)^2\big) = 1 - (2 - 1)^2 = 1 - 1 = 0\)</p>
+</li>
+<li><strong>Límite por la derecha:</strong> \(\displaystyle \lim_{x \to 2^+} f(x) = \lim_{x \to 2^+} (x - 2) = 2 - 2 = 0\)</li>
+</ul>
+<p style="margin-bottom: 0;">Como \(\displaystyle \lim_{x \to 2^-} f(x) = \lim_{x \to 2^+} f(x) = f(2) = 0\), \(f(x)\) es <strong>continua en todo \([0, 4]\)</strong>. Por el <em>Teorema de Weierstrass</em>, tenemos garantizado que alcanza un máximo y un mínimo absolutos en dicho intervalo.</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Búsqueda de puntos candidatos a máximo absoluto y estudio de la monotonía</h4>
+<p>Para localizar el máximo absoluto en un intervalo cerrado \([0, 4]\), debemos analizar tres tipos de puntos: los puntos críticos interiores donde \(f'(x) = 0\), los puntos donde no existe \(f'(x)\) y los extremos del intervalo (\(x = 0\) y \(x = 4\)). Derivamos cada rama:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin-top: 4px;">\[ f'(x) = \begin{cases} -2(x - 1) = -2x + 2 &amp; \text{si } 0 &lt; x &lt; 2 \\[6pt] 1 &amp; \text{si } 2 &lt; x &lt; 4 \end{cases} \]</p>
+<ul style="margin-bottom: 0;">
+<li style="margin-bottom: 6px;">
+<p><strong>Puntos críticos (\(\boldsymbol{f'(x) = 0}\)):</strong> En \((0, 2)\), \(-2x + 2 = 0 \implies \boldsymbol{x = 1}\). En \((2, 4)\), \(f'(x) = 1 \neq 0\).</p>
+</li>
+<li>
+<p><strong>Puntos de no derivabilidad:</strong> En \(x = 2\), las derivadas laterales son \(f'(2^-) = -2(2) + 2 = -2\) y \(f'(2^+) = 1\). Como no coinciden, <strong>\(\nexists f'(2)\)</strong> (punto anguloso en \((2, 0)\)).</p>
+</li>
+</ul>
+</div>
+<!-- Diagrama lineal de signos de f'(x) en [0, 4] -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 116" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowSignGpsMax" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"></path> </marker> </defs> <!-- Segmento del intervalo [0, 4] --> <line x1="55" y1="62" x2="405" y2="62" stroke="#1565c0" stroke-width="2.6" marker-end="url(#arrowSignGpsMax)"></line> <!-- Extremos 0 y 4 --> <line x1="55" y1="53" x2="55" y2="71" stroke="#455a64" stroke-width="2"></line> <text x="55" y="92" font-size="12.5" font-weight="bold" fill="#455a64" text-anchor="middle">0</text> <!-- Punto crítico x = 1 --> <line x1="170" y1="50" x2="170" y2="74" stroke="#1565c0" stroke-width="2.5"></line> <text x="170" y="93" font-size="13.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">1</text> <!-- Punto anguloso x = 2 --> <line x1="288" y1="50" x2="288" y2="74" stroke="#d84315" stroke-width="2.5"></line> <text x="288" y="93" font-size="13.5" font-weight="bold" fill="#d84315" text-anchor="middle">2</text> <text x="288" y="108" font-size="9.5" font-weight="bold" fill="#d84315" text-anchor="middle">(∄ f')</text> <line x1="405" y1="53" x2="405" y2="71" stroke="#455a64" stroke-width="2"></line> <text x="405" y="92" font-size="12.5" font-weight="bold" fill="#455a64" text-anchor="middle">4</text> <!-- Signos y sentido de crecimiento --> <text x="112" y="28" font-size="12.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f'(x) &gt; 0</text> <text x="112" y="47" font-size="11.5" font-weight="bold" fill="#1565c0" text-anchor="middle">Se aleja ↗</text> <text x="229" y="28" font-size="12.5" font-weight="bold" fill="#d84315" text-anchor="middle">f'(x) &lt; 0</text> <text x="229" y="47" font-size="11.5" font-weight="bold" fill="#d84315" text-anchor="middle">Regresa ↘</text> <text x="346" y="28" font-size="12.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f'(x) &gt; 0</text> <text x="346" y="47" font-size="11.5" font-weight="bold" fill="#1565c0" text-anchor="middle">Se aleja ↗</text> </svg></div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Comparación de distancias y determinación del punto más alejado</h4>
+<p>Evaluamos la función \(f(x)\) en todos los puntos candidatos (\(x = 0\), \(x = 1\), \(x = 2\) y \(x = 4\)) y convertimos el resultado a metros multiplicando por \(100\):</p>
+<table style="width: 100%; max-width: 550px; margin: 14px auto; border-collapse: collapse; text-align: center; font-size: 0.94em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 8px;">Instante \(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Valor \(f(x)\) (cientos de m)</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Distancia real</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Interpretación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(f(0) = 1 - (0 - 1)^2 = 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(0\text{ m}\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">Inicio del paseo (en casa)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(f(1) = 1 - (1 - 1)^2 = 1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(100\text{ m}\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">Máximo relativo (primer tramo)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 2\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(f(2) = 2 - 2 = 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(0\text{ m}\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">Mínimo absoluto (vuelve a casa)</td>
+</tr>
+<tr style="background-color: #f0f7ff;">
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #0d47a1;">\(x = 4\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">\(f(4) = 4 - 2 = 2\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">\(200\text{ m}\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #0d47a1;">Máximo absoluto (punto más alejado)</td>
+</tr>
+</tbody>
+</table>
+<!-- Gráfica SVG en paleta de azules de f(x) en [0, 4] -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 285" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBlueGpsMax" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Sombreado suave del dominio [0, 4] --> <rect x="70" y="25" width="340" height="210" fill="#e3f2fd" fill-opacity="0.4"></rect> <!-- Rejilla suave (origen en 70, 235; sx=85, sy=90) --> <g stroke="#e3f2fd" stroke-width="1"> <line x1="155" y1="25" x2="155" y2="235"></line> <line x1="240" y1="25" x2="240" y2="235"></line> <line x1="325" y1="25" x2="325" y2="235"></line> <line x1="410" y1="25" x2="410" y2="235"></line> <line x1="70" y1="145" x2="424" y2="145"></line> <line x1="70" y1="55" x2="424" y2="55"></line> </g> <!-- Ejes coordenados --> <line x1="42" y1="235" x2="428" y2="235" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueGpsMax)"></line> <text x="433" y="239" font-size="12" font-weight="bold" fill="#37474f">x</text> <line x1="70" y1="264" x2="70" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueGpsMax)"></line> <text x="77" y="21" font-size="11.5" font-weight="bold" fill="#37474f">f(x) (×100 m)</text> <!-- Marcas en los ejes --> <g font-size="10.5" fill="#607d8b" text-anchor="middle"> <text x="63" y="251">0</text> <line x1="155" y1="232" x2="155" y2="238" stroke="#1565c0"></line><text x="155" y="251" font-weight="bold" fill="#1565c0">1</text> <line x1="240" y1="232" x2="240" y2="238" stroke="#455a64"></line><text x="240" y="251">2</text> <line x1="325" y1="232" x2="325" y2="238" stroke="#455a64"></line><text x="325" y="251">3</text> <line x1="410" y1="232" x2="410" y2="238" stroke="#d84315"></line><text x="410" y="251" font-weight="bold" fill="#d84315">4</text> </g> <g font-size="10.5" fill="#607d8b" text-anchor="end"> <line x1="67" y1="145" x2="73" y2="145" stroke="#1565c0"></line><text x="63" y="149" font-weight="bold" fill="#1565c0">1</text> <line x1="67" y1="55" x2="73" y2="55" stroke="#d84315"></line><text x="63" y="59" font-weight="bold" fill="#d84315">2</text> </g> <!-- Líneas guía --> <line x1="155" y1="145" x2="155" y2="235" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <line x1="70" y1="145" x2="155" y2="145" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <line x1="410" y1="55" x2="410" y2="235" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <line x1="70" y1="55" x2="410" y2="55" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <!-- Tangente horizontal en el máximo relativo (1, 1) --> <line x1="120" y1="145" x2="190" y2="145" stroke="#0288d1" stroke-width="1.5" stroke-dasharray="4,3"></line> <!-- Primer tramo: parábola y = 1 - (x - 1)^2 en [0, 2] (Bézier cuadrática exacta) --> <path d="M 70,235 Q 155,55 240,235" fill="none" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"></path> <!-- Segundo tramo: recta y = x - 2 en [2, 4] --> <line x1="240" y1="235" x2="410" y2="55" stroke="#0288d1" stroke-width="2.8" stroke-linecap="round"></line> <!-- Puntos destacados --> <circle cx="70" cy="235" r="4" fill="#1565c0"></circle> <text x="78" y="226" font-size="10" font-weight="bold" fill="#0d47a1">(0, 0)</text> <circle cx="155" cy="145" r="4.6" fill="#1565c0"></circle> <text x="155" y="131" font-size="10.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">Máx. rel. (1, 1) · 100 m</text> <circle cx="240" cy="235" r="4.4" fill="#1565c0"></circle> <text x="240" y="269" font-size="10.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">Mín. abs. (2, 0) · 0 m</text> <circle cx="410" cy="55" r="5.2" fill="#d84315"></circle> <text x="404" y="42" font-size="11" font-weight="bold" fill="#d84315" text-anchor="end">Máx. abs. (4, 2) · 200 m</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión final:</strong><br />El punto más alejado de su casa al que llegó Anabel se alcanza al final del paseo, en el instante <strong>\(\boldsymbol{x = 4}\)</strong> (punto \((4, 2)\) de la gráfica), situándose a una <strong>distancia máxima de \(\boldsymbol{200\text{ metros}}\)</strong> (\(2\) cientos de metros).</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mxabsper-ke4ii8iqj" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796469904034-36126qqs7" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796469904034-36126qqs7&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0px; text-align: justify;">A Anabel le ha encantado su nueva aplicación de GPS en el móvil y vuelve a dar un paseo para comprobar su efectividad. En la anterior ocasión, volvió a casa y la aplicación lo detectó sin problema. En esta ocasión no vuelve a casa, se aleja constantemente, a diferentes velocidades. Indica el punto de mayor distancia que ha alcanzado Anabel si la función es la siguiente:</p>
+<p style="text-align: center; margin: 12px 0 4px 0;">\[f(x) = \begin{cases} 4 - (x - 2)^2 &amp; \text{si } 0 \le x \le 1 \\ x + 2 &amp; \text{si } 1 &lt; x \le 3 \end{cases}\]</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<p>Determinar el punto de mayor distancia alcanzado por Anabel equivale a encontrar el <strong>máximo absoluto</strong> de la función \(f(x)\) en el intervalo cerrado \([0, 3]\), donde \(x\) representa el tiempo transcurrido y \(f(x)\) la distancia respecto a su casa.</p>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 16px; margin-bottom: 12px; font-size: 1.1em;">1. Continuidad en \([0, 3]\) (garantía de existencia de extremos absolutos)</h4>
+<p>En los subintervalos \([0, 1)\) y \((1, 3]\), \(f(x)\) está definida mediante expresiones polinómicas, por lo que es continua en ambos tramos. Estudiamos la continuidad en el punto de cambio de rama <strong>\(x = 1\)</strong>:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<ul style="margin-top: 0; margin-bottom: 8px;">
+<li>
+<p><strong>Valor de la función:</strong> \(f(1) = 4 - (1 - 2)^2 = 4 - (-1)^2 = 4 - 1 = 3\)</p>
+</li>
+<li>
+<p><strong>Límite por la izquierda:</strong> \(\displaystyle \lim_{x \to 1^-} f(x) = \lim_{x \to 1^-} \big(4 - (x - 2)^2\big) = 4 - 1 = 3\)</p>
+</li>
+<li>
+<p><strong>Límite por la derecha:</strong> \(\displaystyle \lim_{x \to 1^+} f(x) = \lim_{x \to 1^+} (x + 2) = 1 + 2 = 3\)</p>
+</li>
+</ul>
+<p style="margin-bottom: 0;">Como \(\displaystyle \lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1) = 3\), \(f(x)\) es <strong>continua en todo \([0, 3]\)</strong>. Por el <em>Teorema de Weierstrass</em>, tenemos asegurado que alcanza un máximo y un mínimo absolutos en dicho intervalo.</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Derivabilidad, puntos críticos y estudio de la monotonía</h4>
+<p>Para hallar el máximo absoluto en \([0, 3]\), analizamos los puntos interiores donde \(f'(x) = 0\), los puntos donde no existe \(f'(x)\) y los extremos del intervalo (\(x = 0\) y \(x = 3\)). Derivamos cada rama:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin-top: 4px;">\[ f'(x) = \begin{cases} -2(x - 2) = -2x + 4 &amp; \text{si } 0 &lt; x &lt; 1 \\[6pt] 1 &amp; \text{si } 1 &lt; x &lt; 3 \end{cases} \]</p>
+<ul style="margin-bottom: 0;">
+<li style="margin-bottom: 6px;">
+<p><strong>Puntos críticos (\(\boldsymbol{f'(x) = 0}\)):</strong> En \((0, 1)\), \(-2x + 4 = 0 \implies x = 2 \notin (0, 1)\). En \((1, 3)\), \(f'(x) = 1 \neq 0\). Por tanto, <strong>no existen puntos críticos interiores</strong> donde se anule la derivada.</p>
+</li>
+<li>
+<p><strong>Derivabilidad en \(\boldsymbol{x = 1}\):</strong> Calculamos las derivadas laterales en \(x = 1\): \[ f'(1^-) = \lim_{x \to 1^-} (-2x + 4) = -2(1) + 4 = \boldsymbol{2}, \qquad f'(1^+) = \lim_{x \to 1^+} (1) = \boldsymbol{1} \] Como \(f'(1^-) = 2 \neq 1 = f'(1^+)\), <strong>no existe \(f'(1)\)</strong> (hay un <em>punto anguloso</em> en \((1, 3)\), donde cambia su velocidad).</p>
+</li>
+</ul>
+</div>
+<p>Estudiamos el signo de la velocidad \(f'(x)\) en los dos subintervalos \((0, 1)\) y \((1, 3)\):</p>
+<!-- Diagrama lineal de signos de f'(x) en [0, 3] -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 116" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowSignGps2" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"></path> </marker> </defs> <!-- Segmento del intervalo [0, 3] --> <line x1="65" y1="62" x2="395" y2="62" stroke="#1565c0" stroke-width="2.6" marker-end="url(#arrowSignGps2)"></line> <!-- Extremos 0 y 3 --> <line x1="65" y1="53" x2="65" y2="71" stroke="#455a64" stroke-width="2"></line> <text x="65" y="92" font-size="12.5" font-weight="bold" fill="#455a64" text-anchor="middle">0</text> <!-- Punto anguloso x = 1 --> <line x1="175" y1="50" x2="175" y2="74" stroke="#d84315" stroke-width="2.5"></line> <text x="175" y="93" font-size="13.5" font-weight="bold" fill="#d84315" text-anchor="middle">1</text> <text x="175" y="108" font-size="9.5" font-weight="bold" fill="#d84315" text-anchor="middle">(∄ f')</text> <line x1="395" y1="53" x2="395" y2="71" stroke="#455a64" stroke-width="2"></line> <text x="395" y="92" font-size="12.5" font-weight="bold" fill="#455a64" text-anchor="middle">3</text> <!-- Signos y sentido de crecimiento --> <text x="120" y="28" font-size="12.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f'(x) &gt; 0</text> <text x="120" y="47" font-size="11.5" font-weight="bold" fill="#1565c0" text-anchor="middle">Crece ↗</text> <text x="285" y="28" font-size="12.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f'(x) &gt; 0</text> <text x="285" y="47" font-size="11.5" font-weight="bold" fill="#1565c0" text-anchor="middle">Crece ↗</text> </svg></div>
+<p>Como \(f'(x) &gt; 0\) en \((0, 1)\) y en \((1, 3)\), y \(f\) es continua en \(x = 1\), la función es <strong>estrictamente creciente en todo el intervalo \([0, 3]\)</strong>: tal como describe el enunciado, Anabel se aleja constantemente de su casa durante todo el paseo.</p>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Evaluación de los puntos candidatos y obtención del máximo absoluto</h4>
+<table style="width: 100%; max-width: 550px; margin: 14px auto; border-collapse: collapse; text-align: center; font-size: 0.94em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 8px;">Instante \(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Cálculo de \(f(x)\)</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Punto \((x, f(x))\)</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Interpretación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(f(0) = 4 - (0 - 2)^2 = 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((0, 0)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">Mínimo absoluto (sale de casa)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(f(1) = 4 - (1 - 2)^2 = 3\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((1, 3)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">Punto anguloso (cambio de ritmo)</td>
+</tr>
+<tr style="background-color: #f0f7ff;">
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #0d47a1;">\(x = 3\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">\(f(3) = 3 + 2 = 5\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">\((3, 5)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #0d47a1;">Máximo absoluto (mayor distancia)</td>
+</tr>
+</tbody>
+</table>
+<!-- Gráfica SVG en paleta de azules de f(x) en [0, 3] -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 295" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBlueGps2" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Sombreado suave del dominio [0, 3] --> <rect x="75" y="25" width="315" height="225" fill="#e3f2fd" fill-opacity="0.4"></rect> <!-- Rejilla suave (origen en 75, 250; sx=105, sy=42) --> <g stroke="#e3f2fd" stroke-width="1"> <line x1="180" y1="25" x2="180" y2="250"></line> <line x1="285" y1="25" x2="285" y2="250"></line> <line x1="390" y1="25" x2="390" y2="250"></line> <line x1="75" y1="208" x2="424" y2="208"></line> <line x1="75" y1="166" x2="424" y2="166"></line> <line x1="75" y1="124" x2="424" y2="124"></line> <line x1="75" y1="82" x2="424" y2="82"></line> <line x1="75" y1="40" x2="424" y2="40"></line> </g> <!-- Ejes coordenados --> <line x1="42" y1="250" x2="428" y2="250" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueGps2)"></line> <text x="433" y="254" font-size="12.5" font-weight="bold" fill="#37474f">X</text> <line x1="75" y1="278" x2="75" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueGps2)"></line> <text x="82" y="21" font-size="12.5" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10.5" fill="#607d8b" text-anchor="middle"> <text x="68" y="266">0</text> <line x1="180" y1="247" x2="180" y2="253" stroke="#1565c0"></line><text x="180" y="266" font-weight="bold" fill="#1565c0">1</text> <line x1="285" y1="247" x2="285" y2="253" stroke="#455a64"></line><text x="285" y="266">2</text> <line x1="390" y1="247" x2="390" y2="253" stroke="#d84315"></line><text x="390" y="266" font-weight="bold" fill="#d84315">3</text> </g> <g font-size="10.5" fill="#607d8b" text-anchor="end"> <line x1="72" y1="208" x2="78" y2="208" stroke="#455a64"></line><text x="68" y="212">1</text> <line x1="72" y1="166" x2="78" y2="166" stroke="#455a64"></line><text x="68" y="170">2</text> <line x1="72" y1="124" x2="78" y2="124" stroke="#1565c0"></line><text x="68" y="128" font-weight="bold" fill="#1565c0">3</text> <line x1="72" y1="82" x2="78" y2="82" stroke="#455a64"></line><text x="68" y="86">4</text> <line x1="72" y1="40" x2="78" y2="40" stroke="#d84315"></line><text x="68" y="44" font-weight="bold" fill="#d84315">5</text> </g> <!-- Líneas guía a los ejes --> <line x1="180" y1="124" x2="180" y2="250" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <line x1="75" y1="124" x2="180" y2="124" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <line x1="390" y1="40" x2="390" y2="250" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <line x1="75" y1="40" x2="390" y2="40" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <!-- Primer tramo: parábola y = 4 - (x - 2)^2 en [0, 1] (Bézier cuadrática exacta) --> <path d="M 75.0,250.0 Q 127.5,166.0 180.0,124.0" fill="none" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"></path> <text x="148" y="198" font-size="10.5" font-weight="bold" fill="#1565c0">y = 4 − (x − 2)²</text> <!-- Segundo tramo: recta y = x + 2 en (1, 3] --> <line x1="180" y1="124" x2="390" y2="40" stroke="#0288d1" stroke-width="2.8" stroke-linecap="round"></line> <text x="275" y="72" font-size="11" font-weight="bold" fill="#0288d1" text-anchor="end">y = x + 2</text> <!-- Puntos destacados --> <circle cx="75" cy="250" r="4.2" fill="#1565c0"></circle> <text x="84" y="242" font-size="10" font-weight="bold" fill="#0d47a1">Inicio (0, 0)</text> <circle cx="180" cy="124" r="4.8" fill="#1565c0"></circle> <text x="172" y="114" font-size="10.5" font-weight="bold" fill="#0d47a1" text-anchor="end">Punto anguloso (1, 3)</text> <circle cx="390" cy="40" r="5.2" fill="#d84315"></circle> <text x="384" y="31" font-size="11" font-weight="bold" fill="#d84315" text-anchor="end">Máx. absoluto (3, 5)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión final:</strong><br />El punto de mayor distancia alcanzado por Anabel se obtiene al final del recorrido, en el punto <strong>\(\boldsymbol{(3, 5)}\)</strong> (es decir, en el instante <strong>\(\boldsymbol{x = 3}\)</strong>, a una distancia máxima de <strong>\(\boldsymbol{5\text{ unidades}}\)</strong>, que equivalen a <strong>\(\boldsymbol{500\text{ metros}}\)</strong> si se mantiene la escala en cientos de metros del ejercicio anterior).</div>
+</div>
+<hr />
+<p><span style="color: #236fa1;"><strong>¿No se podría deducir directamente que, al alejarse constantemente, el punto de mayor distancia corresponde al último instante?</strong></span></p>
+<div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin: 0;"><strong>Sí, intuitivamente es totalmente cierto</strong>, pero en matemáticas (y especialmente en un examen de Bachillerato o Selectividad) <strong>no basta con deducirlo de la frase del enunciado</strong>: es necesario demostrarlo analíticamente sobre la función \(f(x)\) por tres motivos clave.</p>
+</div>
+<div style="line-height: 1.6; color: #333333;">
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 12px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. El peligro de las discontinuidades de salto (el motivo matemático más importante)</strong></p>
+<p>Que la función tenga derivada positiva en cada rama (\(f'(x) &gt; 0\) en \((0, 1)\) y en \((1, 3)\)) garantiza que crece <em>dentro de cada tramo por separado</em>, pero <strong>no asegura que el máximo esté al final si hubiera un salto hacia abajo en \(x = 1\)</strong>.</p>
+<p style="margin-bottom: 0;">Por ejemplo, si la segunda rama hubiera sido \(x - 1\) en lugar de \(x + 2\), Anabel habría llegado a una distancia de \(3\) en \(x = 1\), habría saltado hacia abajo y al final (\(x = 3\)) solo estaría a distancia \(2\). Por eso es obligatorio comprobar la <strong>continuidad en el punto de empalme \(x = 1\)</strong>.</p>
+</div>
+<!-- Esquema comparativo SVG en paleta de azules -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 195" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBlueWhy" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5" markerheight="5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Panel izquierdo: Caso del problema (continua en x = 1) --> <rect x="12" y="12" width="212" height="171" rx="5" fill="#f0f7ff" fill-opacity="0.6" stroke="#bbdefb" stroke-width="1"></rect> <text x="118" y="29" font-size="10.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">Con continuidad en x = 1 (Sí vale)</text> <!-- Ejes panel izquierdo (origen 34, 155; sx=46, sy=21) --> <line x1="24" y1="155" x2="196" y2="155" stroke="#455a64" stroke-width="1.2" marker-end="url(#arrowBlueWhy)"></line> <line x1="34" y1="168" x2="34" y2="38" stroke="#455a64" stroke-width="1.2" marker-end="url(#arrowBlueWhy)"></line> <line x1="80" y1="92" x2="80" y2="155" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <text x="80" y="168" font-size="9.5" fill="#455a64" text-anchor="middle">1</text> <text x="172" y="168" font-size="9.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">3</text> <!-- Curva continua --> <path d="M 34,155 Q 57,113 80,92" fill="none" stroke="#1565c0" stroke-width="2.5"></path> <line x1="80" y1="92" x2="172" y2="50" stroke="#0288d1" stroke-width="2.5"></line> <circle cx="80" cy="92" r="3.5" fill="#1565c0"></circle> <circle cx="172" cy="50" r="4.5" fill="#0d47a1"></circle> <text x="166" y="43" font-size="10" font-weight="bold" fill="#0d47a1" text-anchor="end">Máx. en x = 3</text> <!-- Panel derecho: Contraejemplo con discontinuidad de salto --> <rect x="236" y="12" width="212" height="171" rx="5" fill="#f7fbff" stroke="#bbdefb" stroke-width="1"></rect> <text x="342" y="29" font-size="10.5" font-weight="bold" fill="#1565c0" text-anchor="middle">Con salto en x = 1 (f' &gt; 0, pero falla)</text> <!-- Ejes panel derecho (origen 258, 155; sx=46, sy=21) --> <line x1="248" y1="155" x2="420" y2="155" stroke="#455a64" stroke-width="1.2" marker-end="url(#arrowBlueWhy)"></line> <line x1="258" y1="168" x2="258" y2="38" stroke="#455a64" stroke-width="1.2" marker-end="url(#arrowBlueWhy)"></line> <line x1="304" y1="92" x2="304" y2="155" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <text x="304" y="168" font-size="9.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">1</text> <text x="396" y="168" font-size="9.5" fill="#455a64" text-anchor="middle">3</text> <!-- Curva con salto hacia abajo en x = 1 --> <path d="M 258,155 Q 281,113 304,92" fill="none" stroke="#1565c0" stroke-width="2.5"></path> <line x1="304" y1="155" x2="396" y2="113" stroke="#0288d1" stroke-width="2.5"></line> <circle cx="304" cy="92" r="4.5" fill="#0d47a1"></circle> <text x="304" y="81" font-size="10" font-weight="bold" fill="#0d47a1" text-anchor="middle">Máx. en x = 1</text> <circle cx="304" cy="155" r="3.5" fill="#ffffff" stroke="#0288d1" stroke-width="2"></circle> <circle cx="396" cy="113" r="3.5" fill="#0288d1"></circle> </svg></div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 12px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Justificación matemática frente al relato del problema</strong></p>
+<p style="margin-bottom: 0;">En los problemas contextualizados, el texto explica el significado físico, pero la calificación exige <strong>traducir esa afirmación al lenguaje del cálculo</strong>: demostrar mediante el signo de \(f'(x)\) que la función es estrictamente creciente en \([0, 3]\), en lugar de darlo por supuesto sin usar la fórmula.</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 12px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>3. Cómo escribirlo de forma rápida y 100 % rigurosa</strong></p>
+Si quieres resolverlo de la manera más directa posible sin perder rigor, basta con tres pasos breves: <br />• <strong>Continuidad en \(x = 1\):</strong> \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1) = 3 \implies f\) es continua en \([0, 3]\). <br />• <strong>Crecimiento global:</strong> \(f'(x) = -2x + 4 &gt; 0\) en \((0, 1)\) y \(f'(x) = 1 &gt; 0\) en \((1, 3)\). Al ser continua en \(x = 1\), \(f\) es <strong>estrictamente creciente en todo \([0, 3]\)</strong>. <br />• <strong>Conclusión directa:</strong> Por ser estrictamente creciente en \([0, 3]\), su máximo absoluto se alcanza necesariamente en el extremo derecho \(x = 3\), donde \(f(3) = 3 + 2 = 5 \implies\) <strong>punto \((3, 5)\)</strong>.</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/11-extremos-absolutos.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/2-problemas-de-optimizacion.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
