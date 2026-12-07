@@ -53,7 +53,7 @@ Nombre asignatura/materia: Matemáticas II</value>
   </odeProperty>
   <odeProperty>
     <key>pp_modified</key>
-    <value>1796667091301</value>
+    <value>1796671615542</value>
   </odeProperty>
   <odeProperty>
     <key>pp_addExeLink</key>
@@ -1358,9 +1358,9 @@ Si quieres resolverlo de la manera más directa posible sin perder rigor, basta 
     <p style="text-align: justify;">Ya has comprobado que en muchas ocasiones puedes representar situaciones de la naturaleza, la biología o la economía con una función y gracias a las derivadas, podemos encontrar su valor máximo o mínimo.</p>
 <p style="text-align: justify;">Pero la gran dificultad que nos encontramos en ocasiones no es tanto calcular los máximos o los mínimos de una función, sino encontrar la función que represente el problema planteado, es decir, buscar la expresión analítica de la función que debemos optimizar.</p>
 <p style="text-align: justify;">En este vídeo puedes observar la problemática de la construcción de una caja sin tapa con volumen máximo a partir de una hoja de papel cuadrada. </p>
-<p><iframe width="500" height="412" style="display: block; margin-left: auto; margin-right: auto;" src="//www.youtube.com/embed/_0779eQUjCE" frameborder="0"></iframe></p>
+<p style="text-align: center;"><iframe width="500" height="412" src="https://www.youtube.com/embed/_0779eQUjCE?si=pw8ZSAhd0r3BT-h3" allowfullscreen="allowfullscreen"></iframe></p>
 </div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxa860ay-dmnqti9nv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Ya has comprobado que en muchas ocasiones puedes representar situaciones de la naturaleza, la biología o la economía con una función y gracias a las derivadas, podemos encontrar su valor máximo o mínimo.</p>\n<p style=\"text-align: justify;\">Pero la gran dificultad que nos encontramos en ocasiones no es tanto calcular los máximos o los mínimos de una función, sino encontrar la función que represente el problema planteado, es decir, buscar la expresión analítica de la función que debemos optimizar.</p>\n<p style=\"text-align: justify;\">En este vídeo puedes observar la problemática de la construcción de una caja sin tapa con volumen máximo a partir de una hoja de papel cuadrada. </p>\n<p><iframe width=\"500\" height=\"412\" style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"//www.youtube.com/embed/_0779eQUjCE\" frameborder=\"0\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxa860ay-dmnqti9nv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Ya has comprobado que en muchas ocasiones puedes representar situaciones de la naturaleza, la biología o la economía con una función y gracias a las derivadas, podemos encontrar su valor máximo o mínimo.</p>\n<p style=\"text-align: justify;\">Pero la gran dificultad que nos encontramos en ocasiones no es tanto calcular los máximos o los mínimos de una función, sino encontrar la función que represente el problema planteado, es decir, buscar la expresión analítica de la función que debemos optimizar.</p>\n<p style=\"text-align: justify;\">En este vídeo puedes observar la problemática de la construcción de una caja sin tapa con volumen máximo a partir de una hoja de papel cuadrada. </p>\n<p style=\"text-align: center;\"><iframe width=\"500\" height=\"412\" src=\"https://www.youtube.com/embed/_0779eQUjCE?si=pw8ZSAhd0r3BT-h3\" allowfullscreen=\"allowfullscreen\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>0</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
